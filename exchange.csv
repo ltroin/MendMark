@@ -1,0 +1,11 @@
+condition,pathmark_pathmark,mendmark_pathmark,pathmark_mendmark
+clean100,719,819,914
+clean150,935,962,987
+clean200,981,986,995
+del10,950,956,986
+del30,471,453,856
+del50,2,3,179
+sub10,817,839,932
+sub30,45,24,466
+sub50,0,0,31
+dipper,221,198,496
